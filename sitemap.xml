@@ -2,22 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://docs.dotkernel.org/dot-authorization/</loc>
-         <lastmod>2026-01-28</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-authorization/v3/configuration/</loc>
-         <lastmod>2026-01-28</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-authorization/v3/installation/</loc>
-         <lastmod>2026-01-28</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-authorization/v3/overview/</loc>
-         <lastmod>2026-01-28</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-authorization/v3/usage/</loc>
-         <lastmod>2026-01-28</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authorization/v4/configuration/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authorization/v4/installation/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authorization/v4/overview/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authorization/v4/upgrading/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authorization/v4/usage/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
 </urlset>
